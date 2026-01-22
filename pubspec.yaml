@@ -1,0 +1,22 @@
+name: social_lab
+description: Login and Register App with Enhancements
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  cupertino_icons: ^1.0.6
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/nu_logo.png
+    - assets/images/cover.jpeg
+    - assets/images/pfp.jpeg
