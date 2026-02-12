@@ -12,6 +12,7 @@ dependencies:
     sdk: flutter
   provider: ^6.1.2
   cupertino_icons: ^1.0.6
+  cached_network_image: ^3.4.1
 
 flutter:
   uses-material-design: true
