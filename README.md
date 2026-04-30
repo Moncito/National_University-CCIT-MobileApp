@@ -6,7 +6,7 @@ Social Lab is a Flutter-based mobile application developed as part of a laborato
 The project emphasizes code reusability, validation handling, and modern mobile UI design using Flutter.
 
 Features
-Authentication
+Authentications
 
 Login Screen with National University branding
 
